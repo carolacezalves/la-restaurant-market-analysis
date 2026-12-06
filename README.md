@@ -1,32 +1,11 @@
-# Los Angeles Restaurant Market Analysis
+# Sprint 10 — Mercado de restauração de Los Angeles
 
-Estudo bilingue sobre o mercado de restaurantes em Los Angeles e a possibilidade de testar uma cafetaria com serviço robotizado. Inclui notebooks Jupyter, resumos em HTML/PDF, dataset de origem e um site estático bilingue.
+Projeto do bootcamp de Análise de Dados da TripleTen, turma 37. A análise compara tipos de estabelecimento, presença de redes, lugares e concentração por rua. Usa a oferta registada para identificar formatos e localizações a investigar num eventual piloto de cafetaria com serviço robotizado.
 
-## Estrutura
+- [Notebook revisto em português de Portugal](notebooks/analise_mercado_restaurantes_la.ipynb)
+- [Manual de execução](MANUAL.md)
+- [Edição revista em inglês do Reino Unido](en/README.md)
 
-- `English/` — notebook e resumo para investidores em inglês.
-- `Português de Portugal/` — notebook e resumo em português de Portugal.
-- `data/rest_data_us.csv` — conjunto de dados usado nos notebooks.
-- `site/` — site estático pronto para publicação no Render; a pasta contém os relatórios, PDFs, notebooks e dataset para descarregar.
-- `render.yaml` — definição do site estático no Render.
-- `Los_Angeles_Restaurant_Market.code-workspace` — espaço de trabalho para abrir o projecto no VS Code.
+## Materiais da edição anterior
 
-## Abrir no VS Code
-
-Abra `Los_Angeles_Restaurant_Market.code-workspace` ou a pasta do projecto. Para trabalhar nos notebooks, instale as extensões Python e Jupyter no VS Code e seleccione um ambiente Python com `pandas`, `numpy`, `matplotlib`, `seaborn` e `plotly`. O caminho do CSV pode ser actualizado na primeira célula de carregamento, caso necessário.
-
-## GitHub
-
-A pasta local está preparada para versionamento. Depois de criar um repositório vazio no GitHub, use o terminal integrado do VS Code:
-
-```powershell
-git status
-git add .
-git commit -m "Add bilingual LA restaurant market analysis"
-git remote add origin <https://github.com/carolacezalves/la-restaurant-market-analysis>
-git push -u origin main
-```
-
-## Render — site estático
-
-O `render.yaml` publica apenas <https://la-restaurant-market-analysis.onrender.com>
+O repositório mantém os notebooks e os resumos para investidores nas pastas [Português de Portugal](Portugu%C3%AAs%20de%20Portugal/) e [English](https://github.com/carolacezalves/la-restaurant-market-analysis/tree/main/English). O [site estático](https://github.com/carolacezalves/la-restaurant-market-analysis/tree/main/site) reúne os materiais dessa edição.
